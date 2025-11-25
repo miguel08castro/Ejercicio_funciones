@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Figuras Sólidas</title>
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+</head>
+
+<body>
+
+ <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container-fluid">
+
+        <a class="navbar-brand fw-bold" href="/assets/pagina_inicio.html">Geometría</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle fw-semibold" href="#" data-bs-toggle="dropdown">
+                        Figuras Planas
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/assets/figuras planas/triangulo.html">Triángulo</a></li>
+                        <li><a class="dropdown-item" href="/assets/figuras planas/parelelogramo.html">Paralelogramo</a></li>
+                        <li><a class="dropdown-item" href="/assets/figuras planas/Rectangulo.html">Rectángulo</a></li>
+                        <li><a class="dropdown-item" href="/assets/figuras planas/cuadrado.html">Cuadrado</a></li>
+                        <li><a class="dropdown-item" href="/assets/figuras planas/rombo.html">Rombo</a></li>
+                        <li><a class="dropdown-item" href="/assets/figuras planas/deltoide.html">Cometa</a></li>
+                        <li><a class="dropdown-item" href="/assets/figuras planas/trapecio.html">Trapecio</a></li>
+                        <li><a class="dropdown-item" href="/assets/figuras planas/circulo.html">Círculo</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle fw-semibold" href="#" data-bs-toggle="dropdown">
+                        Volúmenes
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/assets/figuras solidas/principal.html">Figuras Sólidas</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+
+  <main class="container mt-4">
+
+    <h2 class="text-center mb-4">Volúmenes</h2>
+
+    <div id="vol-cubo" class="row justify-content-center text-center g-4">
+      <div class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="/assets/img/cubo.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cubo</h5>
+
+            <input type="number" class="form-control mb-2" id="cubo-lado" placeholder="Lado">
+            <p id="res-cubo"></p>
+
+            <button onclick="volumenCubo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="vol-cilindro" class="row justify-content-center text-center g-4">
+      <div class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="/assets/img/cilindro.png" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cilindro</h5>
+
+            <input type="number" class="form-control mb-2" id="cil-radio" placeholder="Radio">
+            <input type="number" class="form-control mb-2" id="cil-altura" placeholder="Altura">
+
+            <p id="res-cilindro"></p>
+
+            <button onclick="volumenCilindro()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="vol-esfera" class="row justify-content-center text-center g-4">
+      <div class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="/assets/img/esfera.png" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Esfera</h5>
+
+            <input type="number" class="form-control mb-2" id="esf-radio" placeholder="Radio">
+
+            <p id="res-esfera"></p>
+
+            <button onclick="volumenEsfera()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="vol-cono" class="row justify-content-center text-center g-4">
+      <div class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="/assets/img/cono.png" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Cono</h5>
+
+            <input type="number" class="form-control mb-2" id="cono-radio" placeholder="Radio">
+            <input type="number" class="form-control mb-2" id="cono-altura" placeholder="Altura">
+
+            <p id="res-cono"></p>
+
+            <button onclick="volumenCono()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="vol-paralelepipedo" class="row justify-content-center text-center g-4 mb-4">
+      <div class="col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+          <img src="/assets/img/pipedo.jpg" class="card-img-top" alt="Paralelepípedo">
+          <div class="card-body">
+            <h5 class="card-title">Paralelepípedo</h5>
+
+            <input type="number" class="form-control mb-2" id="para-lado-a" placeholder="Lado A">
+            <input type="number" class="form-control mb-2" id="para-lado-b" placeholder="Lado B">
+            <input type="number" class="form-control mb-3" id="para-altura" placeholder="Altura">
+
+            <p id="res-paralelepipedo"></p>
+
+            <button onclick="volumenParalelepipedo()" class="btn btn-primary w-100">Calcular</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/solidas.js"></script>
+
+</body>
+</html>
